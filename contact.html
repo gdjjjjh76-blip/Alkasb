@@ -1,0 +1,83 @@
+<!-- contact.html - Contact Page -->
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="AI Kasb Tanlash Platformasi bilan bog'lanish. Savollaringiz va takliflaringiz uchun bizga yozing." />
+    <meta name="keywords" content="kontakt, aloqa, savol, taklif, support, xabar" />
+    <meta name="robots" content="index, follow" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Kontakt - AI Kasb Tanlash" />
+    <meta property="og:description" content="Biz bilan bog'lanish uchun kontakt forma." />
+    <meta property="og:url" content="https://ai-kasb-tanlash.com/contact.html" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Kontakt Forma" />
+    <meta name="twitter:description" content="Biz bilan bog'lanish" />
+    <link rel="canonical" href="https://ai-kasb-tanlash.com/contact.html" />
+    <title>Kontakt - AI Kasb Tanlash | Biz Bilan Bog'lanish</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">AI Kasb</div>
+                <ul class="nav-links">
+                    <li><a href="index.html">Bosh Sahifa</a></li>
+                    <li><a href="about.html">Haqida</a></li>
+                    <li><a href="contact.html" class="active">Kontakt</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <section class="contact-section">
+        <div class="contact-container">
+            <h1>Biz Bilan Aloqa</h1>
+            <p class="contact-subtitle">Sizning savollaringiz va takliflaringizga rahmat</p>
+
+            <div class="contact-content">
+                <form id="contactForm" class="contact-form fade-in-up">
+                    <div class="form-group">
+                        <label for="name">Ism Familya</label>
+                        <input type="text" id="name" name="name" placeholder="Ism Familya" required />
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="your@email.com" required />
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Mavzu</label>
+                        <input type="text" id="subject" name="subject" placeholder="Mavzu" required />
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Xabar</label>
+                        <textarea id="message" name="message" placeholder="Sizning xabaringiz..." rows="6" required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-large">Yuborish</button>
+                </form>
+
+                <div id="successMessage" class="success-message" style="display: none;">
+                    <div class="success-content">
+                        <div class="success-icon">✓</div>
+                        <h3>Xabar Yuborildi!</h3>
+                        <p>Sizning xabaringiz muvaffaqiyatli yuborildi. Tez orada biz siz bilan bog'lanamiz.</p>
+                        <a href="index.html" class="btn btn-primary">Bosh Sahifaga</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 AI Kasb Tanlash Platformasi. Barcha huquqlar himoyalangan.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

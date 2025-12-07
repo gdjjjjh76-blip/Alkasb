@@ -1,0 +1,90 @@
+{
+    "name": "AI Kasb Tanlash Platformasi",
+    "short_name": "AI Kasb",
+    "description": "AI texnologiyasi yordamida kasbni tanlash platformasi. 5 daqiqada o'zingizga mos kasblarni toping.",
+    "start_url": "./index.html",
+    "scope": "./",
+    "display": "standalone",
+    "orientation": "portrait-primary",
+    "background_color": "#0f0f23",
+    "theme_color": "#667eea",
+    "categories": ["business", "education"],
+    "screenshots": [
+        {
+            "src": "./icon-192x192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "form_factor": "narrow"
+        },
+        {
+            "src": "./icon-512x512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "form_factor": "wide"
+        }
+    ],
+    "icons": [
+        {
+            "src": "./icon-192x192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "any"
+        },
+        {
+            "src": "./icon-512x512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any"
+        },
+        {
+            "src": "./icon-maskable-192x192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "./icon-maskable-512x512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ],
+    "shortcuts": [
+        {
+            "name": "Testni Boshlash",
+            "short_name": "Test",
+            "description": "AI kasbiy testini boshlang",
+            "url": "./test.html",
+            "icons": [
+                {
+                    "src": "./icon-96x96.png",
+                    "sizes": "96x96",
+                    "type": "image/png"
+                }
+            ]
+        },
+        {
+            "name": "Haqida",
+            "short_name": "Haqida",
+            "description": "Platformamiz haqida batafsil",
+            "url": "./about.html",
+            "icons": [
+                {
+                    "src": "./icon-96x96.png",
+                    "sizes": "96x96",
+                    "type": "image/png"
+                }
+            ]
+        }
+    ],
+    "share_target": {
+        "action": "/share",
+        "method": "POST",
+        "enctype": "multipart/form-data",
+        "params": {
+            "title": "title",
+            "text": "text",
+            "url": "url"
+        }
+    }
+}
